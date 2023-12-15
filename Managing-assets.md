@@ -15,7 +15,7 @@ Default asset folder structure:
 Upload your assets to the respective directory in the `./assets` directory, and simply run the following command in a terminal which will auto-update the game assets in studio
 
 ```bash title="./shrouvrblx/experiences/{projectname}"
-yarn tarmac
+npm run tarmac
 ```
 
 ## More information
