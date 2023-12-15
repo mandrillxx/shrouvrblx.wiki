@@ -18,7 +18,7 @@
 
 ## Table Of Contents
 
-* [Getting Started](../Getting-started)
-* [Updating](../Updating)
-* [Managing Assets](../Managing-assets)
-* [Entity Component System](../Entity-Component-System)
+* [Getting Started](/Getting-started)
+* [Updating](/Updating)
+* [Managing Assets](/Managing-assets)
+* [Entity Component System](/Entity-Component-System)
