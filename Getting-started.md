@@ -1,8 +1,6 @@
-# Getting Started
+## ShrouvEngine
 
 Let's discover **ShrouvEngine in less than 5 minutes**.
-
-## ShrouvEngine
 
 Get started by **creating a new ShrouvEngine project**.
 
